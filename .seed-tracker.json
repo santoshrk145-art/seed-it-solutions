@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
       "lastSolvedAt": "2026-12-17T04:45:08.555Z"
+    },
+    "Q0.20": {
+      "questionId": "Q0.20",
+      "title": "Print Newline Escape Literal",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
+      "lastSolvedAt": "2026-12-17T04:46:06.947Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T04:45:08.555Z"
+  "lastSynced": "2026-12-17T04:46:06.947Z"
 }
