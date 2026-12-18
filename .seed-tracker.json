@@ -70,14 +70,14 @@
       "questionId": "Q0.9",
       "title": "Print Integer with Explicit Sign",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
+      "category": "Math",
+      "difficulty": "Beginner",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-17T04:44:48.790Z"
+      "folderPath": "Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-17T09:31:07.663Z"
     },
     "Q0.7": {
       "questionId": "Q0.7",
@@ -133,5 +133,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T05:05:22.574Z"
+  "lastSynced": "2026-12-17T09:31:07.663Z"
 }
