@@ -273,8 +273,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
       "lastSolvedAt": "2026-12-28T15:09:37.288Z"
+    },
+    "Q0.174": {
+      "questionId": "Q0.174",
+      "title": "Find Maximum Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
+      "lastSolvedAt": "2026-12-29T02:22:55.889Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-28T15:09:37.288Z"
+  "lastSynced": "2026-12-29T02:22:55.889Z"
 }
