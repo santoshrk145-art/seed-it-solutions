@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-25%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-3-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-22-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-26%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-3-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 25 solutions
+- **PYTHON**: 26 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
 | 2026-12-31 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
 | 2026-12-30 | [Q0.323 - Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) |
 | 2026-12-29 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.5 - Read and Print Integer](./Problems/Level-1/General/Q0.5-read-and-print-integer) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.5-read-and-print-integer) |
 | 2026-12-16 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
-| 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (25 Problems)</b></summary>
+<summary><b>Level 1 (26 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -65,6 +65,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.180 — Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) `Easy` · python
 - [Q0.181 — Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) `Easy` · python
 - [Q0.183 — Swap Halves of Phone Number](./Problems/Level-1/General/Q0.183-swap-halves-of-phone-number) `Easy` · python
+- [Q0.227 — Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) `Easy` · python
 - [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · python
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
